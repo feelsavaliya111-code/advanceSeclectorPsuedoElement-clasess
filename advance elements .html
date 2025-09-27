@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>advance aseclector</title>
+    <style>
+        input[type="text"]{
+            background-color: rgb(47, 64, 47);
+            color: brown;
+            font-size: 20px;
+            border-color: rgb(0, 255, 255);
+            
+        }
+        input[type="password"]{
+            background-color: lightblue;
+            color: red;
+            font-size: 20px;
+            border-color: aquamarine;
+        }
+        ul>li{
+            color: blue;
+            font-size: 25px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+        h2+p{
+        color: purple;
+        font-size: 30px;
+        font-family: 'Courier New', Courier, monospace;
+    }
+        a:hover{
+        color: red;
+        font-size: 20px;
+    }
+    li:nth-child(2){
+        color: brown;
+        font-size: 30px;
+    }
+    h2:not(.head2){
+        color: rgb(188, 12, 12);
+        
+    }
+    p::first-letter{
+        color: red;
+        font-size: 30px;
+        font-family: 'Courier New', Courier, monospace;
+    }
+    .head1{
+        text-decoration: underline;
+        text-transform: uppercase;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        text-indent: 30%;
+    }
+    </style>
+</head>
+<body>
+    <h1>This is Advance Seclector</h1>
+    <h2 class="head1">attribute seclector</h2>
+   <h4> Name:</h4>  <input type="text" placeholder="Enter your name" ><br>
+   <h4> Password:</h4><input type="password" placeholder="Enter your password"><br>
+    
+    <h2 class="head2"> Child seclector</h2>
+    <ul>
+        <li>cup</li>
+        <li>plate</li><!--this is a child seclector-->
+        <li>table</li>
+    </ul>
+    <h2>Sibling seclector</h2 >
+    <p>This is a paragraph</p>
+    <p> This is an another peragraph</p>
+    <h2 class="head3"> This is "not seclector"</h2>
+ 
+    <h2>pseudo classes</h2>
+   <h2> <a href="www.google.com">Google</a></h2><!--this is hover -->
+</body>
+</html>
